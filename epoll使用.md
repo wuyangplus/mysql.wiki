@@ -20,7 +20,7 @@ typedef union epoll_data{
     uint64_t u64;
 } epoll_data_t
 
-struct_epoll_event{
+struct epoll_event{
     uint32_t events;
     epoll_data_t data;
 }
@@ -34,6 +34,8 @@ EPOLLPRI：There is an exceptional condition on the file descriptor
 EPOLLERR: Error condition happened on the associated file descriptor
 EPOLLHUP：Hang up happened on the associated file descriptor
 EPOLLET：Sets the Edge Triggered behavior for the associated file descriptor
+
+返回值 epoll_ctl() returns zero.  When an error occurs, epoll_ctl() returns -1 and errno is set appropriately
 
 3.epoll_wait()
 函数签名 int epoll_wait(int epfd, struct epoll_event *events, int maxevents, int timeout)
