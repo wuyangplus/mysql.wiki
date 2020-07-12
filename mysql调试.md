@@ -14,6 +14,9 @@ attach 进程
 n单步
 s进入函数
 finish跳出函数，返回当前函数的调用处
+ptype 打印变量类型
+info break显示断点
+delete 断点编号，删除断点
 
 注意调试最好从建链开始，或者打断点，
 如果直接attach上去时，已经建链，可能在poll处阻塞
