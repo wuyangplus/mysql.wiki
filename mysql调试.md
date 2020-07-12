@@ -7,6 +7,7 @@ ctrl+]跳转
 ctrl+o跳回
 生成ctags ctags --languages=c++ --langmap=c++:+.c  -R
 还是要指定语言和后缀，否则会出现format error
+info line有时候跳转之后不知道在哪个文件了，info line可以显示文件和行号
 
 3.gdb 
 attach 进程
