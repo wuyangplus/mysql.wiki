@@ -4,6 +4,7 @@
 TlistOpen
 ctags文件只在生成路径下生效，在A路径下生成的tags文件，vim只有在A工作路径下打开文件才能实现跳转
 ctrl+]跳转
+ctrl+o跳回
 生成ctags ctags --languages=c++ --langmap=c++:+.c  -R
 还是要指定语言和后缀，否则会出现format error
 
